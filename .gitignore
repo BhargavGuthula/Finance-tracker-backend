@@ -1,0 +1,52 @@
+# Dependencies
+/node_modules
+
+# Build output
+/dist
+/build
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage
+/coverage
+/.nyc_output
+
+# Runtime
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+.temp
+.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+
+# Diagnostic reports
+report.*.json
+src/app.controller.spec.ts
+test/app.e2e-spec.ts
+test/jest-e2e.json
